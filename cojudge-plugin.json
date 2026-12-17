@@ -1,7 +1,7 @@
 {
   "id": "runtime-java",
   "name": "Java runtime (Temurin 25)",
-  "version": "25.0.5.1",
+  "version": "25.0.5-1",
   "description": "Eclipse Temurin JDK 25 (Microsoft Build of OpenJDK on Windows ARM): run and judge Java without Docker. Requires Cojudge 0.13.0 or newer (older versions install it but keep using Docker).",
   "homepage": "https://adoptium.net",
   "minCojudge": "0.13.0",
