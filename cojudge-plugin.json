@@ -1,8 +1,8 @@
 {
   "id": "runtime-java",
   "name": "Java runtime (Temurin 25)",
-  "version": "25.0.5",
-  "description": "Eclipse Temurin JDK 25: run and judge Java without Docker. Requires Cojudge 0.13.0 or newer (older versions install it but keep using Docker).",
+  "version": "25.0.5.1",
+  "description": "Eclipse Temurin JDK 25 (Microsoft Build of OpenJDK on Windows ARM): run and judge Java without Docker. Requires Cojudge 0.13.0 or newer (older versions install it but keep using Docker).",
   "homepage": "https://adoptium.net",
   "minCojudge": "0.13.0",
   "kind": "runtime",
@@ -21,6 +21,11 @@
     "win32-x64": {
       "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.zip",
       "sha256": "849d380ab0a64d9098e7d3a2de28beb73841c3b255c8284f019ccd8748c5eb5b",
+      "bin": "jdk-25.0.5.1+2/bin"
+    },
+    "win32-arm64": {
+      "url": "https://download.visualstudio.microsoft.com/download/pr/b06e42d9-c16f-439b-b399-bd37144ef051/26dca4ea7402509840edf0f7b4233963/microsoft-jdk-25.0.5.1-windows-aarch64.zip",
+      "sha256": "7d1489ade6ba540211efe5a288c73e8315584d5023da1d2a341428ad15640c9c",
       "bin": "jdk-25.0.5.1+2/bin"
     },
     "darwin-x64": {
